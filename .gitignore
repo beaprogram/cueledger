@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.local/
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+*.p12
+*.apk
+*.db*
+.DS_Store

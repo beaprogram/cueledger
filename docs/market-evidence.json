@@ -1,0 +1,1010 @@
+{
+  "checked": "2026-12-05",
+  "postings": [
+    {
+      "track": "Software developer",
+      "employer": "affirm",
+      "title": "Software Engineer II, Backend",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207671003",
+      "ats_timestamp": "2026-12-02T01:25:25-05:00",
+      "body_sha256": "fa7a5de9373082d3e33f405f7fc1bb4c01d3aff7fd0e829551ddf5415173bf0f",
+      "signals": [
+        "Python",
+        "Kotlin or Swift",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Cloud or containers"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "cloudflare",
+      "title": "Principal Software Engineer, Enterprise Integrations",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8155495?gh_jid=8155495",
+      "ats_timestamp": "2026-12-04T14:24:15-05:00",
+      "body_sha256": "3bd7505349e47254d28e71e0e965ebfc8c46c5fb029a247bdd900b8be1b0acf6",
+      "signals": [
+        "TypeScript or JavaScript",
+        "Python",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Distributed services and scalability",
+        "Events, async, or messaging",
+        "Performance and latency",
+        "Auth, access control or isolation",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Cloud or containers",
+        "Reliability and recovery",
+        "Named observability tools"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "coinbase",
+      "title": "Senior Software Engineer, Backend (Retail Spot)",
+      "location": "Remote - Canada",
+      "url": "https://www.coinbase.com/careers/positions/8243517?gh_jid=8243517",
+      "ats_timestamp": "2026-12-03T15:01:58-05:00",
+      "body_sha256": "a107623967c9b3beed05b217664886d2ddf9d95028c58b3b8726411a8604429b",
+      "signals": [
+        "Distributed services and scalability",
+        "Events, async, or messaging",
+        "Performance and latency",
+        "Ownership from design to release",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "figma",
+      "title": "Software Engineer - Distributed Systems",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/5552549004?gh_jid=5552549004",
+      "ats_timestamp": "2026-10-27T13:40:12-04:00",
+      "body_sha256": "ce28a1e2cd1e608fab89fed36bddc0c9e6770b8d303362e858c9759ff3401fff",
+      "signals": [
+        "TypeScript or JavaScript",
+        "Python",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Distributed services and scalability",
+        "Events, async, or messaging",
+        "Instrumentation, debugging and monitoring",
+        "CI/CD, deployment or release automation",
+        "Cloud or containers",
+        "Reliability and recovery",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "maintainx",
+      "title": "Principal Software Developer, Backend Platform",
+      "location": "Montreal",
+      "url": "https://jobs.ashbyhq.com/maintainx/7e21240a-0bcb-4495-9cd4-aeedc5daad25",
+      "ats_timestamp": "2026-10-29T17:31:52.380+00:00",
+      "body_sha256": "758c7e61e550225d1cde0add5d44e7abfeacc35fb81b0f454886557610987e10",
+      "signals": [
+        "TypeScript or JavaScript",
+        "Node.js",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Events, async, or messaging",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Cloud or containers",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "mongodb",
+      "title": "Senior Software Engineer, Cloud Payments",
+      "location": "Toronto; Vancouver",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397701",
+      "ats_timestamp": "2026-12-03T16:49:09-05:00",
+      "body_sha256": "65d73f927b540ce80e55920210e89c8fadedd9a3833aa62590c67d82da9cea17",
+      "signals": [
+        "Java or Spring",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Cloud or containers",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "robinhood",
+      "title": "Staff Software Engineer, Backend Platform",
+      "location": "Toronto, Canada",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&gh_jid=8244209",
+      "ats_timestamp": "2026-10-30T11:14:12-04:00",
+      "body_sha256": "4883aa0c5475a8126ba99aeba25cbce5a386fd529bb5005a9d3f8c4e723f48fa",
+      "signals": [
+        "Python",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "spotify",
+      "title": "Senior Software Engineer",
+      "location": "Toronto",
+      "url": "https://jobs.lever.co/spotify/e04833c0-9cff-4b5e-b217-91a3bcb57051",
+      "ats_timestamp": null,
+      "body_sha256": "42692526bed576d3521e6ec3895b59bedbe1ed62b055c794322e356b2df6f1bc",
+      "signals": [
+        "Java or Spring",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Auth, access control or isolation",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "stackadapt",
+      "title": "Software Engineer, Identity",
+      "location": "Canada",
+      "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4509035009",
+      "ats_timestamp": "2026-11-23T12:26:40-05:00",
+      "body_sha256": "07222f15324f336a427f2170f59fef2b56bbdd83619fccef592e8b4dec87a24c",
+      "signals": [
+        "Python",
+        "Java or Spring",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Reliability and recovery",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "stripe",
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+      "url": "https://stripe.com/jobs/search?gh_jid=7292520",
+      "ats_timestamp": "2026-11-19T12:09:50-05:00",
+      "body_sha256": "325500a3db8ac65e12417c3394055a3203af685ac8a925c940a8d9c16ade2e20",
+      "signals": [
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Instrumentation, debugging and monitoring",
+        "Cloud or containers",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "elastic",
+      "title": "Principal Software Developer (Java) - Security - Elasticsearch",
+      "location": "Canada",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8082617&gh_jid=8082617",
+      "ats_timestamp": "2026-12-05T00:07:17-05:00",
+      "body_sha256": "dd81e8c5fc2fc4666f74fb3d4a064477b751d282619e8cc088c90536cdddf25f",
+      "signals": [
+        "Java or Spring",
+        "Distributed services and scalability",
+        "Events, async, or messaging",
+        "Performance and latency",
+        "Auth, access control or isolation",
+        "Instrumentation, debugging and monitoring",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Software developer",
+      "employer": "block",
+      "title": "Software Engineer, Privacy Engineering",
+      "location": "Bay Area, CA, United States of America",
+      "url": "http://block.xyz/careers/jobs/5418586008?gh_jid=5418586008",
+      "ats_timestamp": "2026-11-18T20:23:09-05:00",
+      "body_sha256": "edff65ef89e822ea81c3827e29a66bee85d14e1b8007d756bd94bb1da0e9c3a5",
+      "signals": [
+        "Java or Spring",
+        "Kotlin or Swift",
+        "Distributed services and scalability",
+        "Auth, access control or isolation",
+        "Instrumentation, debugging and monitoring",
+        "Cloud or containers",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "block",
+      "title": "Software Engineer, Finance Applications",
+      "location": "Bay Area, CA, United States of America",
+      "url": "http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008",
+      "ats_timestamp": "2026-11-23T14:08:25-05:00",
+      "body_sha256": "1203df982a92671916a017c99b8938444cb623226ba107391eedb5d98a099dca",
+      "signals": [
+        "TypeScript or JavaScript",
+        "Python",
+        "Java or Spring",
+        "Kotlin or Swift",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "State management, sync or offline",
+        "Events, async, or messaging",
+        "Performance and latency",
+        "Auth, access control or isolation",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Cloud or containers",
+        "Reliability and recovery",
+        "Named observability tools",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "affirm",
+      "title": "Software Engineer II, Fullstack (App Experience)",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003",
+      "ats_timestamp": "2026-12-01T14:26:48-05:00",
+      "body_sha256": "93aaa0c9bcd57092134655879e088c2091eb2ed3a24df21fd2dfa16692197504",
+      "signals": [
+        "React or Next.js",
+        "Python",
+        "Kotlin or Swift",
+        "React Native or Expo",
+        "APIs, integrations or contracts",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "ashby",
+      "title": "Senior Product Engineer - Canada",
+      "location": "Remote - Canada",
+      "url": "https://jobs.ashbyhq.com/Ashby/272bc3f4-5af6-4c14-b797-a424b62d306c",
+      "ats_timestamp": "2026-04-30T22:46:21.621+00:00",
+      "body_sha256": "2874afe25a3d43a129ae0cd861d2831f015a34c322f910091b7297d51b18f266",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Node.js",
+        "Kotlin or Swift",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Performance and latency",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "dropbox",
+      "title": "Principal Software Engineer, Product Engineering",
+      "location": "Remote - Canada: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8261916?gh_jid=8261916",
+      "ats_timestamp": "2026-12-01T12:09:43-05:00",
+      "body_sha256": "c636ad08ab3d541bb393ed90c6e724886cd5539c6b0a299b480c7b1c5ce5974e",
+      "signals": [
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "figma",
+      "title": "Software Engineer - Application Platform",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6242561004?gh_jid=6242561004",
+      "ats_timestamp": "2026-11-06T12:11:16-05:00",
+      "body_sha256": "4c797a13d34d24e832a3d3308a7ed5b9e8fc3b7975463c3035d6fbbd0a2b6a8f",
+      "signals": [
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Events, async, or messaging",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Cloud or containers",
+        "Reliability and recovery",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "linear",
+      "title": "Senior / Staff Product Engineer",
+      "location": "North America",
+      "url": "https://jobs.ashbyhq.com/linear/12f8f208-0b9c-4569-bb3d-41c8a197029e",
+      "ats_timestamp": "2026-03-04T02:08:44.483+00:00",
+      "body_sha256": "144938b03ddc265a44ad5eeb43269ffad1fa057b5cda53815c313f9487a029f3",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Distributed services and scalability",
+        "State management, sync or offline",
+        "Events, async, or messaging",
+        "Performance and latency",
+        "Ownership from design to release",
+        "Cloud or containers"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "lyrahealth",
+      "title": "Sr. Software Engineer - Internal Efficiency",
+      "location": "United States",
+      "url": "https://jobs.lever.co/lyrahealth/92833b1f-fd88-4db9-a12e-3733764f3e78",
+      "ats_timestamp": null,
+      "body_sha256": "351bd60cd9a1fd323f7549cc6b83cba950e7c3f67564efac3994466ec790220a",
+      "signals": [
+        "Python",
+        "Java or Spring",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Ownership from design to release"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "bree",
+      "title": "Senior Full-Stack Engineer",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/bree/eb7affed-105c-45d1-be8d-2263a7abbe2c",
+      "ats_timestamp": "2026-09-18T22:43:24.268+00:00",
+      "body_sha256": "4fde7d51db2d8df405e0beba38a4a8f16093973ba2d3c68a2707fd0f3ff931cb",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Node.js",
+        "React Native or Expo",
+        "APIs, integrations or contracts",
+        "Events, async, or messaging",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Named web test tools"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "wealthsimple",
+      "title": "Senior Software Developer, Complex Accounts",
+      "location": "Remote (Canada)",
+      "url": "https://jobs.ashbyhq.com/wealthsimple/71cc353b-06af-4429-9e22-4d1270034d06",
+      "ats_timestamp": "2026-11-13T22:31:35.043+00:00",
+      "body_sha256": "09fb2767ae964f2781a75e4bbd888235ccd8d661b11f95dcc7e5b5a1153b5040",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "React Native or Expo",
+        "Distributed services and scalability",
+        "Auth, access control or isolation",
+        "Automated tests and quality",
+        "Ownership from design to release",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "field-ai",
+      "title": "Software Engineer, Product",
+      "location": "Irvine, CA",
+      "url": "https://jobs.lever.co/field-ai/ed898d0a-d6f7-4f59-b4db-91854ffa6b8e",
+      "ats_timestamp": null,
+      "body_sha256": "7ce8a94638416448a2ef61f1095072a34ea465d71a080802852e12f306ab4b6b",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Node.js",
+        "Python",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Cloud or containers"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "stackadapt",
+      "title": "Senior Full Stack Engineer, Product Led Growth",
+      "location": "Canada",
+      "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4450420009",
+      "ats_timestamp": "2026-11-10T09:55:04-05:00",
+      "body_sha256": "d5d1d9e9d1300b163594e3a7eb0aecf32b3b651351124383ec3f518166ca39c3",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Ownership from design to release",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Application developer",
+      "employer": "reddit",
+      "title": "Senior Software Engineer - DevX",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7950520",
+      "ats_timestamp": "2026-11-23T11:30:54-05:00",
+      "body_sha256": "1a5f1c20fb753f6a88c72c2d145f866e5f38cbcc5da262e18811af4f80045477",
+      "signals": [
+        "Python",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Automated tests and quality",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Cloud or containers",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "USMobile",
+      "title": "Frontend Engineer",
+      "location": "Toronto",
+      "url": "https://jobs.lever.co/USMobile/e32bdff7-79cf-4750-a890-10f7ca800f6c",
+      "ats_timestamp": null,
+      "body_sha256": "62a1a5b7bd8e7578ad8225446afecb992b028b2ab1d4242ac39263570d34f49b",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "React Native or Expo",
+        "State management, sync or offline",
+        "Performance and latency",
+        "Ownership from design to release",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "acquird",
+      "title": "Senior Full Stack Engineer (React, Python)",
+      "location": "Toronto - Hybrid",
+      "url": "https://jobs.ashbyhq.com/acquird/86cc022a-3cd7-4f08-9a9e-57145cc1a2f9",
+      "ats_timestamp": "2024-10-07T15:37:13.656+00:00",
+      "body_sha256": "0e80c22037a5eba4cdc2154af3597ade89e60b7dfe7e7e55837a9f99ed3f86a6",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Python",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Automated tests and quality",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Cloud or containers"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "cardata",
+      "title": "Full-Stack Software Engineer",
+      "location": "Canada - Remote",
+      "url": "https://job-boards.greenhouse.io/cardata/jobs/4242747009",
+      "ats_timestamp": "2026-11-24T11:44:24-05:00",
+      "body_sha256": "f0a5d0e34553090d571d9e2555e81ee2ddcd0303dd3fd046755f885945122110",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Distributed services and scalability",
+        "State management, sync or offline",
+        "Events, async, or messaging",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Cloud or containers",
+        "Named web test tools",
+        "Named observability tools",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "cohere",
+      "title": "Web Developer",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/cohere/4232d337-fbc7-4e8c-81d5-2903ab0eb6e8",
+      "ats_timestamp": "2026-10-27T21:46:02.092+00:00",
+      "body_sha256": "349b4c986befb327e9bfc600427274325b568d26b0d856edcfe985e3877d5e26",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Performance and latency",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "databricks",
+      "title": "Senior Software Frontend Engineer – Dashboards",
+      "location": "Vancouver, Canada",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8230883002",
+      "ats_timestamp": "2026-12-04T04:21:30-05:00",
+      "body_sha256": "13e00ac31e8b6bb46a85a6263a2d68efbbd40368876574f5c9ea7bb1977b4bd8",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Ownership from design to release",
+        "Cloud or containers",
+        "Reliability and recovery",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "figma",
+      "title": "Software Engineer - Full Stack",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/5691911004?gh_jid=5691911004",
+      "ats_timestamp": "2026-10-27T13:40:12-04:00",
+      "body_sha256": "072fa981771d00464e58a684852cbe8e3b78b0ae75e366a10a6d1c30f2a6fee8",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Python",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Reliability and recovery",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "gigi",
+      "title": "Software Engineer, Full Stack",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/gigi/5fb915ce-aa72-41a7-976e-430a10928c24",
+      "ats_timestamp": "2026-08-06T15:16:54.130+00:00",
+      "body_sha256": "03bf40ed5fbd8469e9aaa5608f306a05abef82a08a6ba9a716430f2a2ecd80eb",
+      "signals": [
+        "TypeScript or JavaScript",
+        "Python",
+        "Java or Spring",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Cloud or containers"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "maintainx",
+      "title": "Full-Stack Developer - Core",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/maintainx/0e52923e-6546-4fc8-8c2f-7e6eb743902e",
+      "ats_timestamp": "2026-10-07T16:06:38.425+00:00",
+      "body_sha256": "f9718fc23111e1ae875453f72f8d118032e86753add4238be29a8cdeb6462de7",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Node.js",
+        "Python",
+        "React Native or Expo",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "State management, sync or offline",
+        "Performance and latency",
+        "Auth, access control or isolation",
+        "Automated tests and quality",
+        "Ownership from design to release",
+        "Reliability and recovery",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "stackadapt",
+      "title": "Full Stack Engineer",
+      "location": "Canada",
+      "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4261506009",
+      "ats_timestamp": "2026-11-30T11:56:29-05:00",
+      "body_sha256": "d37f93ddc04006ac3fa95407871aa68c19ea0a0d02fbc4447b19b27048c11907",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Distributed services and scalability",
+        "State management, sync or offline",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Ownership from design to release",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "stripe",
+      "title": "Full Stack Engineer, Link",
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=6447175",
+      "ats_timestamp": "2026-11-19T12:09:48-05:00",
+      "body_sha256": "297b08953e00f83e9883ae7d5268189a849ef69f5ec14f8622f971400c71039c",
+      "signals": [
+        "APIs, integrations or contracts",
+        "Performance and latency",
+        "Instrumentation, debugging and monitoring",
+        "Cloud or containers"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "substack",
+      "title": "Full Stack Software Engineer - Enterprise",
+      "location": "New York",
+      "url": "https://jobs.ashbyhq.com/substack/c03094d4-9164-4cec-98d2-04d3e22da07d",
+      "ats_timestamp": "2026-12-02T18:49:09.776+00:00",
+      "body_sha256": "00412e6cae8702d3df1acfe12787adb09de928e8803ee0ff2d912c7d574435b9",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "APIs, integrations or contracts",
+        "Relational schema, SQL or PostgreSQL",
+        "Ownership from design to release"
+      ]
+    },
+    {
+      "track": "Web and full-stack",
+      "employer": "spotify",
+      "title": "Full Stack Engineer - Music",
+      "location": "New York, NY",
+      "url": "https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650",
+      "ats_timestamp": null,
+      "body_sha256": "64d758e8b08e971c6201725e495c715c7b05ba929f8ca7e6832d72d8491987d9",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Java or Spring",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Ownership from design to release"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "USMobile",
+      "title": "Senior React Native Engineer",
+      "location": "Toronto",
+      "url": "https://jobs.lever.co/USMobile/5c7bd7b9-477a-4006-b766-486eb81bead2",
+      "ats_timestamp": null,
+      "body_sha256": "a93858dafa7f5682013fbcf783c62a302e146f104e80fa55dce847c9d147dc91",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "React Native or Expo",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "CI/CD, deployment or release automation",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "affirm",
+      "title": "Staff Software Engineer, Mobile (App Infrastructure)",
+      "location": "Remote Canada",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
+      "ats_timestamp": "2026-12-01T14:26:48-05:00",
+      "body_sha256": "aa3f391aef89f11642229c8c40faff453823be4c3a685eb11934b2f476ad0338",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "React Native or Expo",
+        "APIs, integrations or contracts",
+        "State management, sync or offline",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Named observability tools"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "bitgo",
+      "title": "Senior Software Engineer - Mobile (React Native/iOS/Android)",
+      "location": "Toronto, Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/bitgo/jobs/8931487002",
+      "ats_timestamp": "2026-11-17T12:44:09-05:00",
+      "body_sha256": "ab1882910eae18ab7c26e9c864b669fd91ac6b0f7bb266f47fc9aed7d9283c4d",
+      "signals": [
+        "TypeScript or JavaScript",
+        "Kotlin or Swift",
+        "React Native or Expo",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Performance and latency",
+        "Auth, access control or isolation",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "block",
+      "title": "Senior iOS Software Engineer, Banking",
+      "location": "Bay Area, CA, United States of America",
+      "url": "http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008",
+      "ats_timestamp": "2026-12-01T15:00:47-05:00",
+      "body_sha256": "3f2464f0c384a5cc9488cf929c1f149a3e0f4c085e5b453b6c5fc2bc878e206a",
+      "signals": [
+        "Kotlin or Swift",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Reliability and recovery",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "bree",
+      "title": "Software Engineer,  Frontend and Mobile",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/bree/c7601cde-1e82-4129-a7a7-aa8e05d74daf",
+      "ats_timestamp": "2026-09-10T16:25:08.130+00:00",
+      "body_sha256": "8e259ac7ef3668a75025754928140648737b76dddd72c2fc1a8370cc01482a13",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "React Native or Expo",
+        "APIs, integrations or contracts",
+        "State management, sync or offline",
+        "Events, async, or messaging",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "Cloud or containers"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "coinbase",
+      "title": "Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)",
+      "location": "Remote - Canada",
+      "url": "https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446",
+      "ats_timestamp": "2026-11-20T15:32:17-05:00",
+      "body_sha256": "566a78fc0bfe46bbfcfd2190962d4ae3a91e6c47ce22622cdac962b854650b89",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React or Next.js",
+        "Kotlin or Swift",
+        "React Native or Expo",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "State management, sync or offline",
+        "Performance and latency",
+        "Ownership from design to release",
+        "Reliability and recovery"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "duolingo",
+      "title": "Senior Software Engineer, Android",
+      "location": "New York, NY; Pittsburgh, PA",
+      "url": "https://careers.duolingo.com/jobs/8628658002?gh_jid=8628658002",
+      "ats_timestamp": "2026-11-23T09:02:19-05:00",
+      "body_sha256": "904968b1e9f0b8b6009780a18410a08707db6f32010fd5e6b590ff7e1ae55819",
+      "signals": [
+        "Kotlin or Swift",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Automated tests and quality"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "reddit",
+      "title": "Senior Android Software Engineer, Consumer Engineering",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8263407",
+      "ats_timestamp": "2026-12-02T16:53:19-05:00",
+      "body_sha256": "83d65959b34124c31eb56b9b1a99e7e229f704203011d7e7e5c232e53224c3e0",
+      "signals": [
+        "Kotlin or Swift",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Auth, access control or isolation",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Reliability and recovery",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "robinhood",
+      "title": "Senior iOS Engineer, Crypto Trading",
+      "location": "Toronto, Canada",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8319701?t=gh_src=&gh_jid=8319701",
+      "ats_timestamp": "2026-11-23T17:00:35-05:00",
+      "body_sha256": "ca05e34c49ab6b9dda229534d7bac82d69eaca4a8120a6844ffa6a4cba2ba877",
+      "signals": [
+        "Kotlin or Swift",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "sonyinteractiveentertainmentglobal",
+      "title": "Software Engineer II / Software Developer II (React Native)",
+      "location": "Canada, Waterloo, ON",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6134526004",
+      "ats_timestamp": "2026-12-02T13:30:46-05:00",
+      "body_sha256": "cdf2d43fd38a421e7ae8ca96e2a2ffb710103ff21781e574ff29fb130cdba45e",
+      "signals": [
+        "TypeScript or JavaScript",
+        "React Native or Expo",
+        "Android or iOS",
+        "State management, sync or offline",
+        "Performance and latency",
+        "Automated tests and quality",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Accessibility and responsive UI"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "stripe",
+      "title": "Android Engineer, Terminal - CA",
+      "location": "Toronto, CA",
+      "url": "https://stripe.com/jobs/search?gh_jid=8274893",
+      "ats_timestamp": "2026-11-19T12:10:13-05:00",
+      "body_sha256": "fbfbaef7642d685acb69a728c34fe59f01804cbd0e92b56c90cd330c151b6359",
+      "signals": [
+        "Python",
+        "Java or Spring",
+        "Kotlin or Swift",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability"
+      ]
+    },
+    {
+      "track": "Mobile",
+      "employer": "maintainx",
+      "title": "Senior Principal Software Developer, Mobile Platform",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/maintainx/18416cb9-5a75-45ea-b04f-236a0d567a1a",
+      "ats_timestamp": "2026-10-22T14:00:40.404+00:00",
+      "body_sha256": "666a34b8febe13c74babd93959dee15709a27f8b0f98696ba51c89b3b1e48c02",
+      "signals": [
+        "React Native or Expo",
+        "Android or iOS",
+        "APIs, integrations or contracts",
+        "Distributed services and scalability",
+        "Performance and latency",
+        "Instrumentation, debugging and monitoring",
+        "Ownership from design to release",
+        "CI/CD, deployment or release automation",
+        "Accessibility and responsive UI"
+      ]
+    }
+  ],
+  "totals": {
+    "Python": 15,
+    "Kotlin or Swift": 12,
+    "APIs, integrations or contracts": 39,
+    "Distributed services and scalability": 32,
+    "Automated tests and quality": 22,
+    "Instrumentation, debugging and monitoring": 27,
+    "Cloud or containers": 18,
+    "TypeScript or JavaScript": 27,
+    "Relational schema, SQL or PostgreSQL": 12,
+    "Events, async, or messaging": 11,
+    "Performance and latency": 33,
+    "Auth, access control or isolation": 9,
+    "Ownership from design to release": 34,
+    "CI/CD, deployment or release automation": 12,
+    "Reliability and recovery": 20,
+    "Named observability tools": 4,
+    "Accessibility and responsive UI": 21,
+    "Node.js": 5,
+    "Java or Spring": 10,
+    "State management, sync or offline": 10,
+    "React or Next.js": 21,
+    "React Native or Expo": 12,
+    "Android or iOS": 11,
+    "Named web test tools": 2
+  },
+  "taxonomy_regex": {
+    "Languages and frameworks": {
+      "TypeScript or JavaScript": "\\b(typescript|javascript)\\b",
+      "React or Next.js": "\\b(react(?!\\s+native)|react\\.js|next\\.js|reactjs)\\b",
+      "Node.js": "\\b(node\\.js|nodejs|node\\s+(?:and|or)\\s+\\w+)\\b",
+      "Python": "\\bpython\\b",
+      "Java or Spring": "\\b(java|spring boot)\\b",
+      "Kotlin or Swift": "\\b(kotlin|swift(?:ui)?)\\b",
+      "React Native or Expo": "\\b(react[- ]native|expo)\\b",
+      "Android or iOS": "\\b(android|ios)\\b"
+    },
+    "Architecture and state": {
+      "APIs, integrations or contracts": "\\b(rest(?:ful)?|graphql|rpc|apis?|sdk[s]?|integrations?)\\b",
+      "Relational schema, SQL or PostgreSQL": "\\b(sql|postgres(?:ql)?|relational|database schema)\\b",
+      "Distributed services and scalability": "\\b(distributed systems?|microservices|scalability|scalable|high[- ]throughput|distributed services?)\\b",
+      "State management, sync or offline": "\\b(state management|offline[- ]first|offline support|offline[- ]capable|offline mode|synchroniz(?:e|ation|ing)|sync engine|redux|zustand|react query|tanstack query)\\b",
+      "Events, async, or messaging": "\\b(kafka|rabbitmq|pub[/ -]sub|sqs|event[- ]driven|message queues?|event streams?|asynchronous|async)\\b",
+      "Performance and latency": "\\b(performance|latency|throughput|profiling|responsiveness)\\b",
+      "Auth, access control or isolation": "\\b(authentication|authorization|access control|tenant isolation|multi[- ]tenant|oauth|oidc|rbac|secure storage)\\b"
+    },
+    "Verification, operations and delivery": {
+      "Automated tests and quality": "\\b(automated tests?|test automation|testing|unit tests?|integration tests?|end[- ]to[- ]end tests?|e2e|test coverage|well[- ]tested)\\b",
+      "Instrumentation, debugging and monitoring": "\\b(observability|monitor\\w*|instrument\\w*|telemetry|logging|tracing|debug\\w*|incident response)\\b",
+      "Ownership from design to release": "\\b(end[- ]to[- ]end|ship\\w*|rollout\\w*|full (?:development|product) lifecycle|production support)\\b",
+      "CI/CD, deployment or release automation": "\\b(ci[/ -]cd|continuous (?:integration|delivery|deployment)|pipelines? for delivery|release automation|feature flags?|deployment automation|github actions)\\b",
+      "Cloud or containers": "\\b(aws|azure|gcp|google cloud|kubernetes|docker|cloud (?:infrastructure|platforms?))\\b",
+      "Reliability and recovery": "\\b(reliability|fault[- ]tolerant|resilien\\w*|failover|recovery|retry|retries|idempotenc\\w*|backpressure)\\b",
+      "Named web test tools": "\\b(playwright|vitest|jest|cypress)\\b",
+      "Named observability tools": "\\b(prometheus|grafana|datadog|sentry|opentelemetry|new relic)\\b",
+      "Accessibility and responsive UI": "\\b(accessibility|accessible|wcag|responsive design|mobile[- ]first|responsive)\\b"
+    }
+  }
+}

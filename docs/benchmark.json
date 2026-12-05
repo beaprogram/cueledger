@@ -1,0 +1,22 @@
+{
+  "environment": {
+    "platform": "darwin",
+    "architecture": "arm64",
+    "node": "v24.22.1"
+  },
+  "workload": "Loopback HTTP and file-backed SQLite WAL, synchronous FULL, twelve-request bursts with competing versions",
+  "rounds": 160,
+  "requests": 1920,
+  "accepted": 560,
+  "staleConflicts": 1040,
+  "idempotentRetries": 320,
+  "verifiedRevision": 560,
+  "convergedSnapshots": 6,
+  "watcherOverflows": 12,
+  "watchSlotsRecovered": true,
+  "deterministicReplay": true,
+  "p95WriteMs": 7.63,
+  "p99WriteMs": 9.53,
+  "p95ObservedUpdateMs": 7.228,
+  "writesPerSecond": 2841.6
+}
