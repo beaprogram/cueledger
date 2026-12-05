@@ -1,0 +1,8 @@
+FROM node:24-bookworm-slim
+WORKDIR /app
+COPY package.json ./
+COPY src src
+COPY server server
+USER node
+EXPOSE 10000
+CMD ["node","server/cloud.ts"]

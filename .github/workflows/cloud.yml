@@ -1,0 +1,33 @@
+name: Hosted demo verification
+
+on:
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: Trigger the free Render service deploy hook before verification
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Start Render deployment
+        if: inputs.deploy
+        env:
+          RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          test -n "$RENDER_DEPLOY_HOOK"
+          curl --fail --silent --max-time 30 "$RENDER_DEPLOY_HOOK" --output /dev/null
+      - name: Verify hosted service
+        run: |
+          curl --fail --silent --show-error --retry 8 --retry-all-errors --retry-max-time 180 --max-time 35 https://cueledger-demo-api.onrender.com/healthz --output /dev/null
+          node tools/smoke-cloud.mjs

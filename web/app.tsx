@@ -5,6 +5,8 @@ import {httpTransport,Replica} from "../src/client.ts";
 import type {Actor,Board,Command,Cue,Lane} from "../src/protocol.ts";
 import {initialBoard,LANES,messages} from "../src/protocol.ts";
 import {browserTransport,replicaCache} from "./storage.ts";
+import {cloudAvailable,cloudOrigin,forgetShared,loadShared,startShared} from "./shared.ts";
+import type {Shared} from "./shared.ts";
 import "./style.css";
 
 const params=new URLSearchParams(location.search);
@@ -19,6 +21,16 @@ if (!tab) {
 const stationId = tab+(second ? "-second" : "");
 
 function App() {
+  const [shared,setShared]=useState(()=>serverMode ? null : loadShared());
+  const [starting,setStarting]=useState(false);
+  const [cloudError,setCloudError]=useState("");
+  async function connectShared() {
+    setCloudError("");
+    setStarting(true);
+    try {setShared(await startShared());setConnected(true);}
+    catch {setCloudError("The hosted rehearsal is unavailable. Browser rehearsal is still ready.");}
+    finally {setStarting(false);}
+  }
   const [role,setRole]=useState<Actor>(()=> {
     const saved=sessionStorage.getItem(`cueledger-role:${stationId}`);
     return saved==="planner" || saved==="director" ? saved : second ? "planner" : "director";
@@ -26,15 +38,24 @@ function App() {
   const [connected,setConnected]=useState(()=>sessionStorage.getItem(`cueledger-online:${stationId}`)!=="false");
   useEffect(()=>{sessionStorage.setItem(`cueledger-role:${stationId}`,role)},[role]);
   useEffect(()=>{sessionStorage.setItem(`cueledger-online:${stationId}`,String(connected))},[connected]);
-  return <Station key={role} role={role} setRole={setRole} connected={connected} setConnected={setConnected}/>;
+  function returnToBrowser() {
+    forgetShared();setShared(null);setCloudError("");setConnected(true);
+  }
+  return <Station key={shared?.id ?? role} role={shared?.role ?? role} setRole={setRole}
+    connected={connected} setConnected={setConnected} shared={shared}
+    start={connectShared} leave={returnToBrowser} starting={starting} cloudError={cloudError}/>;
 }
 
-function Station({role,setRole,connected,setConnected}:{role:Actor,setRole:(r:Actor)=>void,connected:boolean,setConnected:(v:boolean)=>void}) {
+function Station({role,setRole,connected,setConnected,shared,start,leave,starting,cloudError}:{
+  role:Actor;setRole:(r:Actor)=>void;connected:boolean;setConnected:(v:boolean)=>void;shared:Shared|null;
+  start:()=>Promise<void>;leave:()=>void;starting:boolean;cloudError:string;
+}) {
   const [,refresh]=useState(0);
   const notify=useRef(()=>{});
   const [replica]=useState(()=>new Replica(
-    serverMode ? httpTransport(role) : browserTransport(role),
-    replicaCache(`${serverMode ? "server" : "browser"}:${stationId}:${role}`),stationId,
+    shared ? httpTransport(role,cloudOrigin,shared.token,"/v1/rehearsals/"+shared.id)
+      : serverMode ? httpTransport(role) : browserTransport(role),
+    replicaCache(`${shared?.id ?? (serverMode ? "server" : "browser")}:${stationId}:${role}`),stationId,
     ()=>notify.current(),
   ));
   const [ready,setReady]=useState(false);
@@ -74,17 +95,28 @@ function Station({role,setRole,connected,setConnected}:{role:Actor,setRole:(r:Ac
     <header className="nav">
       <a className="logo" href="./" aria-label="CueLedger home"><img src="./mark.svg" alt=""/>CueLedger</a>
       <div className="station-settings">
+        {shared ? <span className="role">{role==="director" ? "Director" : "Planner"}</span> :
         <label className="role">Role <select aria-label="Role" value={role} onChange={e=>setRole(e.target.value as Actor)}>
           <option value="director">Director</option><option value="planner">Planner</option>
-        </select></label>
+        </select></label>}
         <button className="ghost" disabled={!ready} onClick={()=>setConnected(!connected)}>{connected ? "Go offline" : "Reconnect"}</button>
       </div>
     </header>
     <main>
       <div className="headline">
-        <div><h1>Control room</h1><p>{serverMode ? "Connected rehearsal server" : "Browser rehearsal"} · {second ? "Second station" : "Primary station"}</p></div>
-        <a className="text-link" href={`?station=${second ? "first" : "second"}${serverMode?"&mode=server":""}`} target="_blank" rel="noreferrer">Open another station ↗</a>
+        <div><h1>Control room</h1><p>{shared ? "Hosted rehearsal" : serverMode ? "Connected rehearsal server" : "Browser rehearsal"} · {second ? "Second station" : "Primary station"}</p></div>
+        {shared ? <div className="actions">
+          {shared.invite && <a className="text-link" href={shared.invite} target="_blank" rel="noreferrer">Open planner invite ↗</a>}
+          <button className="ghost" onClick={leave}>Return to browser rehearsal</button>
+        </div> : <div className="actions">
+          <a className="text-link" href={`?station=${second ? "first" : "second"}${serverMode?"&mode=server":""}`} target="_blank" rel="noreferrer">Open another station ↗</a>
+          {cloudAvailable && !serverMode && <button className="ghost" disabled={starting} onClick={()=>void start()}>
+            {starting ? "Connecting to hosted rehearsal…" : "Start shared rehearsal"}
+          </button>}
+        </div>}
       </div>
+      {cloudError && <p role="status">{cloudError}</p>}
+      {shared && <p className="notice">Rehearsal expires after 20 minutes. Use fictional cue notes.</p>}
       <section className="live-strip" aria-label="Current cue">
         <div className={active?"on-air":"clear"}><span className="indicator" aria-hidden="true"/>{active ? "ON AIR" : "STANDING BY"}</div>
         <div className="active-title"><strong>{active?.title ?? "No live cue"}</strong>{active && <span>{active.lane}</span>}</div>

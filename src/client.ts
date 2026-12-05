@@ -28,7 +28,7 @@ export class TransportError extends Error {
   constructor(message:string,seconds=0) { super(message); this.seconds=seconds; }
 }
 
-export function httpTransport(actor:Actor,root="",token=LAB_TOKENS[actor]):Transport {
+export function httpTransport(actor:Actor,root="",token=LAB_TOKENS[actor],prefix="/v1"):Transport {
   async function fetchApi(path:string,opts:RequestInit={}) {
     const response = await fetch(root+path,{...opts,headers:{
       authorization:"Bearer "+token,...opts.headers,
@@ -40,18 +40,18 @@ export function httpTransport(actor:Actor,root="",token=LAB_TOKENS[actor]):Trans
   }
   return {
     async read(signal) {
-      const response = await fetchApi("/v1/state",{signal});
+      const response = await fetchApi(prefix+"/state",{signal});
       if (!response.ok) throw new TransportError("Could not load the board.");
       return await response.json() as Board;
     },
     async wait(after,signal) {
-      const response = await fetchApi("/v1/updates?after="+after,{signal});
+      const response = await fetchApi(prefix+"/updates?after="+after,{signal});
       if (response.status === 204) return null;
       if (!response.ok) throw new TransportError("Could not follow the board.");
       return await response.json() as Board;
     },
     async post(envelope,signal) {
-      const response = await fetchApi("/v1/commands",{method:"POST",signal,
+      const response = await fetchApi(prefix+"/commands",{method:"POST",signal,
         headers:{"content-type":"application/json"},body:JSON.stringify(envelope)});
       if (![200,403,409].includes(response.status)) throw new TransportError("The command could not be delivered.");
       return await response.json() as Commit;

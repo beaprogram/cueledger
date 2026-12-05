@@ -1,8 +1,10 @@
 # CueLedger
 
+[![Verify and publish](https://github.com/beaprogram/cueledger/actions/workflows/verify.yml/badge.svg)](https://github.com/beaprogram/cueledger/actions/workflows/verify.yml)
+
 CueLedger is a running-order system for live productions. The React control room and native Android planner share a versioned API. A planner can save a draft during a network outage. A director advances each cue against the current board revision, and the board allows one live cue at a time.
 
-[Open the browser rehearsal](https://beaprogram.github.io/cueledger/) · [Design decisions](docs/design.md) · [API and operations](docs/operations.md) · [48-posting market audit](docs/market-audit.md)
+[Live App](https://beaprogram.github.io/cueledger/) · [Design decisions](docs/design.md) · [API and operations](docs/operations.md) · [48-posting market audit](docs/market-audit.md)
 
 ## Try the workflow
 
@@ -13,6 +15,12 @@ CueLedger is a running-order system for live productions. The React control room
 5. In the control room, take and complete a cue. Dependent cues become available after their prerequisite finishes.
 
 The public browser rehearsal uses IndexedDB and a service worker. State is shared by stations in one browser profile. The local backend provides shared state across browser contexts and Android. Both use synthetic rehearsal data.
+
+## Hosted shared rehearsal
+
+Choose **Start shared rehearsal** on the [live app](https://beaprogram.github.io/cueledger/), then open the planner invite on another browser or device. Each rehearsal gets an isolated in-memory SQLite board and distinct director and planner capabilities. Only the director can send live commands. The invite carries the planner capability in its URL fragment.
+
+The [hosted API](https://cueledger-demo-api.onrender.com/healthz) allows browser requests from `https://beaprogram.github.io`. Rehearsals expire after 20 minutes, and Render can reset them when it restarts or idles. The browser rehearsal starts immediately and keeps its own state in IndexedDB. Use fictional data.
 
 ## Architecture
 
@@ -107,4 +115,4 @@ The conflict mix is controlled by the workload. The observed update timing start
 
 GitHub Actions verifies the system and publishes the static rehearsal to GitHub Pages. It needs no paid infrastructure or secrets. To publish a fork, select **GitHub Actions** under **Settings → Pages** and run **Verify and publish rehearsal** on its main branch. To remove public access, unpublish the Pages site from the same settings page.
 
-The Node application, SQLite database, and Android-to-server traffic run locally. The demo uses shared lab role keys with a loopback binding. See [the release checklist](docs/repository-checklist.md) for deployment boundaries.
+The Compose and Android instructions run a separate local authority backed by a file-based SQLite database. The demo uses shared lab role keys with a loopback binding. See [the release checklist](docs/repository-checklist.md) for deployment boundaries.

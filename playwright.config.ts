@@ -1,11 +1,13 @@
 import {defineConfig} from "@playwright/test";
 
+const port=Number(process.env.CUELEDGER_E2E_PORT ?? 18773);
+const root="http://127.0.0.1:"+port;
 export default defineConfig({
   testDir:"tests",
   testMatch:"**/*.spec.ts",
-  use:{baseURL:"http://127.0.0.1:8773",browserName:"chromium",trace:"retain-on-failure"},
+  use:{baseURL:root,browserName:"chromium",trace:"retain-on-failure"},
   webServer:{
-    command:"PORT=8773 CUELEDGER_DB=:memory: npm start",
-    url:"http://127.0.0.1:8773/healthz",
+    command:`PORT=${port} CUELEDGER_DB=:memory: npm start`,
+    url:root+"/healthz",
   },
 });
